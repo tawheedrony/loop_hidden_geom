@@ -1,4 +1,4 @@
-# loop_hidden_geom
+# Exploring Representation Geometry of Looped Transformers 
 
 What does each extra pass of a **looped transformer** do to its hidden states? This repository tracks the geometry of
 the last-token representation through every layer application of six looped models and two ordinary ones.
