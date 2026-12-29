@@ -1,0 +1,12 @@
+torch==2.15.0
+transformers==5.27.1
+accelerate==1.16.0
+huggingface_hub==2.4.0
+datasets==5.2.0
+pyarrow
+safetensors==0.8.0
+tokenizers==0.23.3
+sentencepiece==0.2.1
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
